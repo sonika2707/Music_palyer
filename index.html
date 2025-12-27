@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Music Web Player</title>
+  <link rel="stylesheet" href="task2.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">My<span>Music</span></div>
+
+      <nav class="nav-main">
+        <a href="#" class="nav-item active">Home</a>
+        <a href="#" class="nav-item">Browse</a>
+        <a href="#" class="nav-item">Radio</a>
+        <a href="#" class="nav-item">Podcasts</a>
+      </nav>
+
+      <div class="nav-section-title">Your Library</div>
+      <nav class="nav-secondary">
+        <a href="#" class="nav-item">Recently Played</a>
+        <a href="#" class="nav-item">Liked Songs</a>
+        <a href="#" class="nav-item">Playlists</a>
+        <a href="#" class="nav-item">Albums</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Settings</span>
+      </div>
+    </aside>
+
+    <!-- Main area -->
+    <main class="main">
+      <!-- Top bar -->
+      <header class="topbar">
+        <div class="search-box">
+          <span class="icon">🔍</span>
+          <input type="text" placeholder="Search for songs, artists, albums" />
+        </div>
+        <div class="user-pill">
+          <span class="avatar">A</span>
+          <span class="name">Arjun</span>
+        </div>
+      </header>
+
+      <!-- Scrollable content -->
+      <section class="content">
+        <!-- Hero banner -->
+        <section class="hero">
+          <div class="hero-text">
+            <p class="tag">Featured playlist</p>
+            <h1>Midnight Chill Mix</h1>
+            <p class="meta">Smooth electronic and lo‑fi beats for late‑night coding.</p>
+            <button class="btn-primary">Play</button>
+            <button class="btn-secondary">Add to Library</button>
+          </div>
+          <div class="hero-art">
+            <div class="hero-cover">♪</div>
+          </div>
+        </section>
+
+        <!-- Horizontal sections -->
+        <section class="row">
+          <div class="row-header">
+            <h2>Trending Now</h2>
+            <a href="#">View all</a>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-cover c1"></div>
+              <h3>Top India</h3>
+              <p>Updated daily · Hindi, Tamil, Telugu</p>
+            </article>
+            <article class="card">
+              <div class="card-cover c2"></div>
+              <h3>Fresh Hits</h3>
+              <p>Brand new releases every week</p>
+            </article>
+            <article class="card">
+              <div class="card-cover c3"></div>
+              <h3>Focus Flow</h3>
+              <p>Instrumentals to get in the zone</p>
+            </article>
+            <article class="card">
+              <div class="card-cover c4"></div>
+              <h3>90s Rewind</h3>
+              <p>Bollywood & indie nostalgia</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="row">
+          <div class="row-header">
+            <h2>Made For You</h2>
+            <a href="#">View all</a>
+          </div>
+          <div class="card-grid small">
+            <article class="card">
+              <div class="card-cover s1"></div>
+              <h3>Daily Mix 1</h3>
+              <p>Lo‑fi · Synthwave</p>
+            </article>
+            <article class="card">
+              <div class="card-cover s2"></div>
+              <h3>Daily Mix 2</h3>
+              <p>Pop · Indie</p>
+            </article>
+            <article class="card">
+              <div class="card-cover s3"></div>
+              <h3>Chill Beats</h3>
+              <p>Calm background tunes</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Bottom player bar -->
+    <footer class="player-bar">
+      <div class="player-left">
+        <div class="thumb"></div>
+        <div class="track-meta">
+          <div class="title">Night Drive</div>
+          <div class="artist">City Lights</div>
+        </div>
+      </div>
+
+      <div class="player-center">
+        <div class="controls">
+          <button class="icon-btn small">🔀</button>
+          <button class="icon-btn small">⏮</button>
+          <button class="icon-btn play">▶</button>
+          <button class="icon-btn small">⏭</button>
+          <button class="icon-btn small">🔁</button>
+        </div>
+        <div class="progress-row">
+          <span class="time">1:12</span>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+          <span class="time">3:47</span>
+        </div>
+      </div>
+
+      <div class="player-right">
+        <button class="icon-btn small">📁</button>
+        <div class="volume">
+          <span class="icon">🔊</span>
+          <div class="progress-bar mini">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
